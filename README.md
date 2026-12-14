@@ -115,16 +115,3 @@ curl.exe -X POST http://127.0.0.1:8000/api/scan `
   -H "Content-Type: application/json" `
   -d "{\"job_title\":\"Software Trainee\",\"company_name\":\"Test Corp\",\"recruiter_email\":\"hr@gmail.com\",\"job_url\":\"http://bit.ly/test-job\",\"description\":\"Pay registration fee of Rs 2000 for guaranteed placement without interview.\"}"
 ```
-
----
-
-## Troubleshooting Common Errors on Windows
-
-1. **`npm : File ... npm.ps1 cannot be loaded because running scripts is disabled`**
-   - Use `npm.cmd` instead of `npm` (e.g., `npm.cmd install`, `npm.cmd run dev`).
-2. **`ERROR 1045 (28000): Access denied for user 'root'@'localhost'`**
-   - Set `MYSQL_PASSWORD` in `backend\.env` to match your MySQL 8 password.
-3. **`Program 'python.exe' failed to run` (Windows Store App Execution Alias)**
-   - Run the full Python binary path (`C:\Users\rambh\AppData\Local\Python\bin\python.exe`) or disable the `python.exe` alias in Windows *Manage app execution aliases*.
-4. **VirusTotal Lookup Not Running**
-   - `VT_API_KEY` is optional. Without it, the local cybersecurity heuristic engine performs all structural, payment, claims, urgency, and community checks.
